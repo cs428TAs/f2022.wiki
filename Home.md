@@ -24,3 +24,4 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 1   | [[Group Project Example]]                         | 0
 2   | [[Frasgird]]                                      | 0
+3   | [[My Little Project]]                             | 1
