@@ -3,3 +3,5 @@
 http://frasgird.com/frasgird-the-game/
 
 If you are interested, put your name below and increment the counter on the main wiki page:
+
+Bruce Webster
