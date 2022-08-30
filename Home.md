@@ -25,3 +25,4 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Group Project Example]]                         | 0
 2   | [[Frasgird]]                                      | 1
 3   | [[My Little Project]]                             | 1
+4   | [[Daily Planner iOS App]                          | 1
