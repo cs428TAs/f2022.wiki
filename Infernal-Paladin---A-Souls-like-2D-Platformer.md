@@ -2,7 +2,7 @@
 
 PROPOSED BY: Brigham Whitaker
 
-I propose we develop a video game that is a Souls-like 2D Platformer. The game would use the Unity Game Engine.
+I propose we develop a video game that is a Souls-like 2D Platformer.
 
 The object of the game would be to fight enemies to increase in strength so as to fight bosses scattered throughout a game world. The player would risk losing progress towards their next increase of strength should their character die, though they can recover said progress if they successfully return to the location of their death.
 
