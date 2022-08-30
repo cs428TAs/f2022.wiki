@@ -15,6 +15,7 @@ The inspiration for this game is other Souls-like games, such as Dark Souls 3, a
 * Respawning enemies that can be killed and can kill the player.
 * A progression system.
 
+***
 
 ### Interested People:
 Brigham Whitaker
