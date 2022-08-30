@@ -2,7 +2,7 @@
 
 PROPOSED BY: Brigham Whitaker
 
-I propose we develop a video game that is a Turn-based Strategy Game. The game would use the Unity Game Engine.
+I propose we develop a video game that is a Turn-based Strategy Game.
 
 The object of the game would be to control a team of characters that gain in experience and ability to fight enemies on a tactical map.
 
