@@ -6,6 +6,6 @@ I have never really liked the default iOS calendar app. I have found some very s
 <li> More colorful UI than the default iOS calendar app, maybe some simple animations to keep things interesting </li>
 
 Interested people:
-==================
+------------------
 
 Kye Elliott
