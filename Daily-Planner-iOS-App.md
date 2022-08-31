@@ -5,6 +5,8 @@ I have never really liked the default iOS calendar app. I have found some very s
 <li> Potentially add a widget that could be placed on the home screen to show daily events </li>
 <li> More colorful UI than the default iOS calendar app, maybe some simple animations to keep things interesting </li>
 
+* It has come to my attention that the most reliable way to create an iOS app is by using XCode which is exclusive to Mac. Depending on the needs of our group members, we can create either an iOS or Android app. *
+
 Interested people:
 ------------------
 
