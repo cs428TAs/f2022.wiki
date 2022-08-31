@@ -7,6 +7,11 @@ I have never really liked the default iOS calendar app. I have found some very s
 
 * It has come to my attention that the most reliable way to create an iOS app is by using XCode which is exclusive to Mac. Depending on the needs of our group members, we can create either an iOS or Android app. *
 
+```
+It has come to my attention that the most reliable way to create an iOS app is by using XCode which is exclusive to Mac. Depending on the needs of our group members, we can create either an iOS or Android app, although iOS would be preferred.
+...
+```
+
 Interested people:
 ------------------
 
