@@ -10,3 +10,4 @@ Potential Features:
 Interested in contributing:
 
 * Ben Frodsham (bfrodsham@gmail.com)
+* Kye Elliott (kye.lauchlin.elliott@outlook.com)
