@@ -32,3 +32,4 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[Campus Collab: Students Sell Their Skills]]     | 3
 9   | [[Spaceship Game with Unique Control/Input Mechanisms]]           | 1
 10  | [[Self Reliance Personal Finances Companion App]] | 1
+11  | [[Secret Santa]]                                  | 1
