@@ -13,6 +13,3 @@ An app where university students can connect, collaborate, and offer their skill
 * Ben Frodsham (bfrodsham@gmail.com)
 * Kye Elliott (kye.lauchlin.elliott@outlook.com)
 * Cara Hamilton (carahami13@gmail.com)
-
-
-**NOTE**: If you happen to be taking CS 405 as well, let us know via Slack or email! We're looking for one more person to join our 405 group to do this project for both classes. If you're not in CS 405, don't worry, you definitely won't be expected to help out with any of the requirements in that class.
