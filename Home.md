@@ -30,3 +30,4 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Empyrean Tactics - A Turn-based Strategy Game]] | 1
 7   | [[BYU-Branded Malware]]                           | 2
 8   | [[Campus Collab: Students Sell Their Skills]]     | 3
+9   | [[Spaceship Game with Analog Controls]]           | 1
