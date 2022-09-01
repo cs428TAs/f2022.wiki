@@ -16,3 +16,4 @@ To learn more about the Personal Finances Self-Reliance course, check out the ha
 
 ## Interested People:
 Alexis Alvarez
+Chaz Gundry
