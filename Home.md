@@ -29,4 +29,4 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Infernal Paladin - A Souls-like 2D Platformer]] | 1
 6   | [[Empyrean Tactics - A Turn-based Strategy Game]] | 1
 7   | [[BYU-Branded Malware]]                           | 2
-8   | [[Campus Collab: Students Sell Their Skills]]     | 2
+8   | [[Campus Collab: Students Sell Their Skills]]     | 3
