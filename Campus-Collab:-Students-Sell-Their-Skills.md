@@ -13,3 +13,4 @@ An app where university students can connect, collaborate, and offer their skill
 * Ben Frodsham (bfrodsham@gmail.com)
 * Kye Elliott (kye.lauchlin.elliott@outlook.com)
 * Cara Hamilton (carahami13@gmail.com)
+* Jax Matthews
