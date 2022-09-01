@@ -11,3 +11,4 @@ Interested in contributing:
 
 * Ben Frodsham (bfrodsham@gmail.com)
 * Kye Elliott (kye.lauchlin.elliott@outlook.com)
+* Cara Hamilton (carahami13@gmail.com)
