@@ -16,6 +16,8 @@ The potential for this game will likely take those who are interested beyond the
 * other features yet to be determined
 
 
+Android is highly preferred for system.
+
 Looking for people with creativity, ingenuity, or just an interest in fun
 
 ## Interested People:
