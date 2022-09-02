@@ -7,16 +7,12 @@ Dobbulquartz is a turn-based game on a gridded map, involving teams made up of p
 The potential for this game will likely take those who are interested beyond the end of the semester, but the features initially instituted can be flexible to our needs this semester.
 
 ### Basic Gameplay features: 
-* different faction/capability units to select from at game start
-* destroying obstacle blocks, including the treasured dobbulquartz to obtain it
-* combat between units based on stats, possibly with minor rng
-* optional turn limit
-* varying number of players/teams (we may start with it fixed at 2)
-* purchasable or faction-based team bonuses
-* other features yet to be determined
+* The ability to choose from varying units and factions to construct a team/force for each match
+* Unit movements and actions, including destroying obstacle blocks and combat with opposing units
+* other features based on developer interests
 
 
-Android is highly preferred for system.
+Android is my personal preference for chosen system.
 
 Looking for people with creativity, ingenuity, or just an interest in fun
 
