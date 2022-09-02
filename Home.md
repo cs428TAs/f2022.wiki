@@ -34,3 +34,4 @@ After the deadline for proposals are in, students will put their names on lists 
 10  | [[Self Reliance Personal Finances Companion App]] | 2
 11  | [[Secret Santa]]                                  | 1
 12  | [[Financial Advisor Assistant]]                   | 1
+13  | [[Dobbulquartz: Another Turn Based Strategy Game]]| 1
