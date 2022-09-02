@@ -18,6 +18,6 @@ The inspiration for this game is other Souls-like games, such as Dark Souls 3, a
 ***
 
 ### Interested People:
-Brigham Whitaker
-Chaz Gundry
+Brigham Whitaker,
+Chaz Gundry,
 Bryton Wilson
