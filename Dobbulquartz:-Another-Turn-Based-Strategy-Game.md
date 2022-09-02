@@ -1,6 +1,6 @@
 PROPOSED BY: Bryton Wilson
 
-NOM NOM NOM! YUMMY IS THE DOBBULQUARTZ! AND NONE ELSE SHALL OBTAIN YON SUBSTANCE!
+NOM NOM NOM! YUMMY IS THE DOBBULQUARTZ! I CRAVE IT! YOU SHALL NOT TAKE MY DOBBULQUARTZ!
 
 Dobbulquartz is a turn-based game on a gridded map, involving teams made up of pre-purchased units and abilities/bonuses. The objective is to be the team to obtain the most dobbulquartz. The style in my mind would be cartoon fantasy, but I can't be picky.
 
