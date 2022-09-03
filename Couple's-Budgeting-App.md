@@ -14,3 +14,5 @@ A "couple" would be able to create an account that allows them to edit/view a bu
 * **Income/Expense Tracking:** There are a lot of ways this could be approached.  What came to my mind was to have a "zero base budget".  The idea is that couples would zero out their income and expenses making sure every dollar is accounted for.  This would help couples plan their monthly budget and make sure both partners understand their financial goals together.
 
 The overall design would be very simple and easy to navigate allowing couples a stress-free budget plan.
+
+_Proposed by: Bryce Collins_
