@@ -16,3 +16,5 @@ A "couple" would be able to create an account that allows them to edit/view a bu
 The overall design would be very simple and easy to navigate allowing couples a stress-free budget plan.
 
 _Proposed by: Bryce Collins_
+
+Kye Elliott
