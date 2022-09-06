@@ -17,4 +17,4 @@ The overall design would be very simple and easy to navigate allowing couples a 
 
 _Proposed by: Bryce Collins_
 
-Kye Elliott
+Kye Elliott, Ignacio R. de Almeida
