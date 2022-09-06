@@ -31,9 +31,9 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[BYU-Branded Malware]]                           | 2
 8   | [[Campus Collab: Students Sell Their Skills]]     | 4
 9   | [[Spaceship Game with Unique Control/Input Mechanisms]]           | 1
-10  | [[Self Reliance Personal Finances Companion App]] | 2
+10  | [[Self Reliance Personal Finances Companion App]] | 3
 11  | [[Secret Santa]]                                  | 2
 12  | [[Financial Advisor Assistant]]                   | 1
 13  | [[Dobbulquartz: Another Turn Based Strategy Game]]| 1
 14  | [[Couple's Budgeting App]]                        | 3
-15  | [[Pickleball Court Reviewing App]]                | 2
+15  | [[Pickleball Court Reviewing App]]                | 3
