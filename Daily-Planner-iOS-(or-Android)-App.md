@@ -16,4 +16,6 @@ we can create either an iOS or Android app, although iOS would be preferred.
 Interested people:
 ------------------
 
-Kye Elliott
+Kye Elliott,
+
+Alexis Alvarez
