@@ -15,5 +15,6 @@ I propose an app that allows users to track their finances and budget in the way
 To learn more about the Personal Finances Self-Reliance course, check out the handbook here: [Personal Finances Handbook](https://www.churchofjesuschrist.org/manual/personal-finances-for-self-reliance?lang=eng)
 
 ## Interested People:
-Alexis Alvarez
-Chaz Gundry
+Alexis Alvarez,
+Chaz Gundry,
+Ignacio R. de Almeida
