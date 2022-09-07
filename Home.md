@@ -37,4 +37,4 @@ After the deadline for proposals are in, students will put their names on lists 
 13  | [[Dobbulquartz: Another Turn Based Strategy Game]]| 1
 14  | [[Couple's Budgeting App]]                        | 4
 15  | [[Pickleball Court Reviewing App]]                | 3
-16  | [[Property Management Assistant]]                 | 1
+16  | [[Property Management Assistant]]                 | 2
