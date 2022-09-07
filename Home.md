@@ -41,3 +41,4 @@ After the deadline for proposals are in, students will put their names on lists 
 17  | [[Dethrone the Hackerrank/Leetcode CS Interview Questions ]]      | 1
 18  | [[Skull King Score Keeper App ]] | 1
 19  | [[A Second hand Marketplace]]                     | 2
+19  | [[Open World Game Explore Utah Valley]]           | 1
