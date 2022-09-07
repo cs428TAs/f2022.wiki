@@ -6,3 +6,6 @@ This would be a web application for property managers to be able to have all the
 
 There is a huge market for property managers, especially in university towns. Charging a subscription for the product is one way to make money, as well as allowing local businesses to pay for advertising when services are requested.
 
+Interested parties:
+Owner, 
+Bryton W
