@@ -6,7 +6,6 @@ I'm a new grad student at BYU and one of the things that really fazed me when in
 
 An App/WebApp with verified users (BYU ID at first, can later be extended to accommodate other use cases). 
 
-****Salient points - **** 
 * The products listed would be categorized (eg - Apartment Lease, Books, Electronics, Furniture, Kitchen Appliances/Utensils, Clothes etc)
 * The app will allow you to share(split the cost) for subscriptions to Netflix, Disney, Chegg etc
 * Should have a mechanism in place to flag people selling/sharing homework and assignments
