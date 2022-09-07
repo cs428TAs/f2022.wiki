@@ -23,7 +23,7 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
 1   | [[Group Project Example]]                         | 0
-2   | [[Frasgird]]                                      | 1
+2   | [[Frasgird]]                                      | 2
 3   | [[My Little Project]]                             | 1
 4   | [[Daily Planner iOS (or Android) App]]            | 2
 5   | [[Infernal Paladin - A Souls-like 2D Platformer]] | 3
