@@ -19,4 +19,6 @@ _Proposed by: Bryce Collins_
 
 Kye Elliott, 
 Ignacio R. de Almeida, 
-Alexis Alvarez
+Alexis Alvarez,
+Aarohi Bhatt,
+Vigynesh Bhatt
