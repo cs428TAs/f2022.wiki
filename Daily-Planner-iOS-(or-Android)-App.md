@@ -17,5 +17,6 @@ Interested people:
 ------------------
 
 Kye Elliott,
-
-Alexis Alvarez
+Alexis Alvarez,
+Vigynesh Bhatt,
+Aarohi Bhatt
