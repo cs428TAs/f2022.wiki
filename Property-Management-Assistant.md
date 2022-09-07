@@ -8,4 +8,5 @@ There is a huge market for property managers, especially in university towns. Ch
 
 Interested parties:
 Owner, 
-Bryton W
+Bryton W,
+Brigham Whitaker
