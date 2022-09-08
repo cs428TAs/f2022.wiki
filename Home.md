@@ -28,7 +28,7 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[Daily Planner iOS (or Android) App]]            | 5
 5   | [[Infernal Paladin - A Souls-like 2D Platformer]] | 3
 6   | [[Empyrean Tactics - A Turn-based Strategy Game]] | 1
-7   | [[BYU-Branded Malware]]                           | 2
+7   | [[BYU-Branded Malware]]                           | 3
 8   | [[Campus Collab: Students Sell Their Skills]]     | 5
 9   | [[Spaceship Game with Unique Control/Input Mechanisms]]           | 1
 10  | [[Self Reliance Personal Finances Companion App]] | 3
