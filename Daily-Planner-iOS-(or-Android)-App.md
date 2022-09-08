@@ -20,4 +20,5 @@ Kye Elliott,
 Alexis Alvarez,
 Vigynesh Bhatt,
 Aarohi Bhatt,
-Blake Jensen
+Blake Jensen,
+Trevor McClellan
