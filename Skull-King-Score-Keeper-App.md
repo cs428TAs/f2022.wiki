@@ -6,5 +6,6 @@ This particular card game involves trying to "bet" the amount of hands that you 
 
 
 
-Interested:
-Blake Jensen
+Interested:  
+Blake Jensen  
+Nolan Barry 
