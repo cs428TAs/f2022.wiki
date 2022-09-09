@@ -16,3 +16,4 @@ An app where university students can connect, collaborate, and offer their skill
 * Jax Matthews (jxsmatthews@gmail.com)
 * Blake Jensen (blakejensen93@gmail.com)
 * Tammy Farnsworth (tamsonfarns@gmail.com)
+* Bryce Collins (brycedustincollins@gmail.com)
