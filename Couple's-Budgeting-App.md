@@ -23,3 +23,4 @@ Alexis Alvarez,
 Aarohi Bhatt,
 Vigynesh Bhatt,
 Josh Belot
+Carlos Evelo
