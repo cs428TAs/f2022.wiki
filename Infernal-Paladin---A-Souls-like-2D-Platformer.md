@@ -21,4 +21,5 @@ The inspiration for this game is other Souls-like games, such as Dark Souls 3, a
 Brigham Whitaker,
 Chaz Gundry,
 Bryton Wilson,
-Jeremy Lewis
+Jeremy Lewis, 
+Tammy Farnsworth
