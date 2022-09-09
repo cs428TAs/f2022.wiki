@@ -4,4 +4,4 @@ I think it would be really fun to make a spaceship simulator-type game in which 
 
 Interested People:
 
-Chaz Gundry, Benjamin Harden
+Chaz Gundry, Benjamin Harden, Corban Anderson
