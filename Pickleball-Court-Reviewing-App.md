@@ -4,7 +4,7 @@ There are lots of pickleball courts around, but each of them have their own pers
 The app would be fairly simple, a google map feature to look for courts around and a reusable page for each court to read/leave a review. Could include a feature to include scheduled tournaments/blackout times.
 
 # Interested in contributing
-Trav Feller,  
+Trav Feller,
 Nolan Barry,
 Ignacio R. de Almeida,
 Joshua Higgins,
