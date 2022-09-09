@@ -6,5 +6,5 @@ There is some extra work to be done on the basic design (not everyone in a famil
 
 #### Interested:
 Nolan Barry,
-Kye Elliott
+Kye Elliott, 
 Tammy Farnsworth
