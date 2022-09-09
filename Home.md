@@ -39,7 +39,7 @@ After the deadline for proposals are in, students will put their names on lists 
 15  | [[Pickleball Court Reviewing App]]                | 3
 16  | [[Property Management Assistant]]                 | 3
 17  | [[Dethrone the Hackerrank/Leetcode CS Interview Questions ]]      | 1
-18  | [[Skull King Score Keeper App ]] | 3
+18  | [[Skull King Score Keeper App ]] | 4
 19  | [[A Second hand Marketplace]]                     | 3
 20  | [[Open World Game - Explore Utah Valley]]           | 1
 21  | [[Board Game PC Adaptation]]                      | 1
