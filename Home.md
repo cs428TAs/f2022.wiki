@@ -25,7 +25,7 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Group Project Example]]                         | 0
 2   | [[Frasgird]]                                      | 2
 3   | [[My Little Project]]                             | 1
-4   | [[Daily Planner iOS (or Android) App]]            | 6
+4   | [[Daily Planner iOS (or Android) App]]            | 7
 5   | [[Infernal Paladin - A Souls-like 2D Platformer]] | 5
 6   | [[Empyrean Tactics - A Turn-based Strategy Game]] | 2
 7   | [[BYU-Branded Malware]]                           | 3
@@ -35,11 +35,11 @@ After the deadline for proposals are in, students will put their names on lists 
 11  | [[Secret Santa]]                                  | 4
 12  | [[Financial Advisor Assistant]]                   | 1
 13  | [[Dobbulquartz: Another Turn Based Strategy Game]]| 1
-14  | [[Couple's Budgeting App]]                        | 6
+14  | [[Couple's Budgeting App]]                        | 7
 15  | [[Pickleball Court Reviewing App]]                | 5
 16  | [[Property Management Assistant]]                 | 3
 17  | [[Dethrone the Hackerrank/Leetcode CS Interview Questions ]]      | 1
-18  | [[Skull King Score Keeper App ]] | 5
+18  | [[Skull King Score Keeper App ]] | 6
 19  | [[A Second hand Marketplace]]                     | 5
 20  | [[Open World Game - Explore Utah Valley]]           | 1
 21  | [[Board Game PC Adaptation]]                      | 1
