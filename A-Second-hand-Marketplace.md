@@ -23,4 +23,4 @@ An App/WebApp with verified users (BYU ID at first, can later be extended to acc
 
 Proposed by - Vigynesh Bhatt
 
-Backers - Vigynesh Bhatt, Aarohi Bhatt, Trevor McClellan
+Backers - Vigynesh Bhatt, Aarohi Bhatt, Trevor McClellan, Joshua Higgins, Vinh Le
