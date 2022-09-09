@@ -21,4 +21,5 @@ Alexis Alvarez,
 Vigynesh Bhatt,
 Aarohi Bhatt,
 Blake Jensen,
-Trevor McClellan
+Trevor McClellan,
+Carlos Evelo
