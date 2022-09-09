@@ -22,4 +22,5 @@ Vigynesh Bhatt,
 Aarohi Bhatt,
 Blake Jensen,
 Trevor McClellan,
-Carlos Evelo
+Carlos Evelo,
+Josh Belot
