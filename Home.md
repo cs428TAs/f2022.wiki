@@ -36,7 +36,7 @@ After the deadline for proposals are in, students will put their names on lists 
 12  | [[Financial Advisor Assistant]]                   | 1
 13  | [[Dobbulquartz: Another Turn Based Strategy Game]]| 1
 14  | [[Couple's Budgeting App]]                        | 6
-15  | [[Pickleball Court Reviewing App]]                | 3
+15  | [[Pickleball Court Reviewing App]]                | 5
 16  | [[Property Management Assistant]]                 | 3
 17  | [[Dethrone the Hackerrank/Leetcode CS Interview Questions ]]      | 1
 18  | [[Skull King Score Keeper App ]] | 4
