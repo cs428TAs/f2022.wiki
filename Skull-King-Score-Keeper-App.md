@@ -11,4 +11,5 @@ Blake Jensen,
 Nolan Barry,  
 Samuel Marberger, 
 Carlos Evelo, 
-Alexis Alvarez
+Alexis Alvarez,
+Josh Belot
