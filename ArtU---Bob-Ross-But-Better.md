@@ -12,6 +12,9 @@ Emma Bennion, an Art BFA Major at BYU, invented this app idea. She explains her 
 > "Science and math provide an understanding of a universal experience, while arts provide a universal understanding of a personal experience. It took me a while to understand the importance of the latter. Art has given me confidence in myself; it has shaped me, validated my experiences,  and challenged me to improve. As I’ve experienced art's transformative effect in my own life, I’ve gained a greater desire to share it with others. ArtU goes beyond a Bob Ross tutorial. It would provide individuals with an experience that not only teaches skill but more importantly is an instigator and remedy for our inherent desires for connection, self-expression, and self-discovery."
 
 
+
+
+
 _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 
 **Interested: Eliza Hales**
