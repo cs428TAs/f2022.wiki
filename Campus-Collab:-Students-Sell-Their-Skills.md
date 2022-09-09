@@ -15,3 +15,4 @@ An app where university students can connect, collaborate, and offer their skill
 * Cara Hamilton (carahami13@gmail.com)
 * Jax Matthews (jxsmatthews@gmail.com)
 * Blake Jensen (blakejensen93@gmail.com)
+* Tammy Farnsworth (tamsonfarns@gmail.com)
