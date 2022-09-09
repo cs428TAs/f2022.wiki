@@ -21,4 +21,5 @@ Kye Elliott,
 Ignacio R. de Almeida, 
 Alexis Alvarez,
 Aarohi Bhatt,
-Vigynesh Bhatt
+Vigynesh Bhatt,
+Josh Belot
