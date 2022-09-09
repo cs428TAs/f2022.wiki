@@ -32,7 +32,7 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[Campus Collab: Students Sell Their Skills]]     | 6
 9   | [[Spaceship Game with Unique Control/Input Mechanisms]]           | 1
 10  | [[Self Reliance Personal Finances Companion App]] | 3
-11  | [[Secret Santa]]                                  | 3
+11  | [[Secret Santa]]                                  | 4
 12  | [[Financial Advisor Assistant]]                   | 1
 13  | [[Dobbulquartz: Another Turn Based Strategy Game]]| 1
 14  | [[Couple's Budgeting App]]                        | 6
