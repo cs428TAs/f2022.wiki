@@ -26,8 +26,8 @@ After the deadline for proposals are in, students will put their names on lists 
 2   | [[Frasgird]]                                      | 2
 3   | [[My Little Project]]                             | 1
 4   | [[Daily Planner iOS (or Android) App]]            | 6
-5   | [[Infernal Paladin - A Souls-like 2D Platformer]] | 4
-6   | [[Empyrean Tactics - A Turn-based Strategy Game]] | 1
+5   | [[Infernal Paladin - A Souls-like 2D Platformer]] | 5
+6   | [[Empyrean Tactics - A Turn-based Strategy Game]] | 2
 7   | [[BYU-Branded Malware]]                           | 3
 8   | [[Campus Collab: Students Sell Their Skills]]     | 6
 9   | [[Spaceship Game with Unique Control/Input Mechanisms]]           | 1
