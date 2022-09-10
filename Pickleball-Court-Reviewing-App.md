@@ -11,4 +11,5 @@ Joshua Higgins,
 Brandon Vinh Le
 Carlos Evelo,
 Bryce Collins,
-Ameilya Monson
+Ameilya Monson,
+Jared Strong
