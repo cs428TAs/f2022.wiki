@@ -29,14 +29,14 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Infernal Paladin - A Souls-like 2D Platformer]] | 5
 6   | [[Empyrean Tactics - A Turn-based Strategy Game]] | 3
 7   | [[BYU-Branded Malware]]                           | 4
-8   | [[Campus Collab: Students Sell Their Skills]]     | 8
+8   | [[Campus Collab: Students Sell Their Skills]]     | 7
 9   | [[Spaceship Game with Unique Control/Input Mechanisms]]           | 3
 10  | [[Self Reliance Personal Finances Companion App]] | 3
 11  | [[Secret Santa]]                                  | 5
 12  | [[Financial Advisor Assistant]]                   | 1
 13  | [[Dobbulquartz: Another Turn Based Strategy Game]]| 2
 14  | [[Couple's Budgeting App]]                        | 8
-15  | [[Pickleball Court Reviewing App]]                | 6
+15  | [[Pickleball Court Reviewing App]]                | 7
 16  | [[Property Management Assistant]]                 | 3
 17  | [[Better Way of Doing Programming Interviews]]      | 1
 18  | [[Skull King Score Keeper App ]] | 6
