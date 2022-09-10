@@ -10,4 +10,5 @@ Ignacio R. de Almeida,
 Joshua Higgins,
 Brandon Vinh Le
 Carlos Evelo,
-Bryce Collins
+Bryce Collins,
+Ameilya Monson
