@@ -8,4 +8,4 @@ There is some extra work to be done on the basic design (not everyone in a famil
 Nolan Barry,
 Kye Elliott, 
 Tammy Farnsworth,
-Alexis Alvarez
+Alexis Alvarez, Ameilya Monson
