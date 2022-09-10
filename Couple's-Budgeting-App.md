@@ -24,4 +24,5 @@ Aarohi Bhatt,
 Vigynesh Bhatt,
 Josh Belot
 Carlos Evelo,
-Ameilya Monson
+Ameilya Monson,
+Jared Strong
