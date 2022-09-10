@@ -17,4 +17,4 @@ Android is my personal preference for chosen system.
 Looking for people with creativity, ingenuity, or just an interest in fun
 
 ## Interested People:
-Bryton Wilson
+Bryton Wilson, Justin McBride
