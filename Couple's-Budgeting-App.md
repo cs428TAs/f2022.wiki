@@ -25,4 +25,5 @@ Vigynesh Bhatt,
 Josh Belot
 Carlos Evelo,
 Ameilya Monson,
-Jared Strong
+Jared Strong,
+Eliza Hales
