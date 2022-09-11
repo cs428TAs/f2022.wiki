@@ -43,4 +43,4 @@ After the deadline for proposals are in, students will put their names on lists 
 19  | [[A Second hand Marketplace]]                     | 5
 20  | [[Open World Game - Explore Utah Valley]]           | 1
 21  | [[Board Game PC Adaptation]]                      | 2
-22  | [[ArtU (Bob Ross But More)]]                      | 2
+22  | [[ArtU (Bob Ross But More)]]                      | 3
