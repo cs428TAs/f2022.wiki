@@ -16,3 +16,4 @@ If this goes somewhere I'd be totally down to turn it into a company
 If you are interested, please put your name below:
 
 Corban Anderson
+Eliza Hales
