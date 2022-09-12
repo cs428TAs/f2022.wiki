@@ -18,4 +18,4 @@ The inspiration for this game is other Turn-based Strategy games, such as Final 
 ***
 
 ### Interested People:
-Brigham Whitaker, Tammy Farnsworth, Justin McBride
+Brigham Whitaker, Tammy Farnsworth, Justin McBride, Bryton Wilson
