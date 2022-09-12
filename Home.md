@@ -35,7 +35,7 @@ After the deadline for proposals are in, students will put their names on lists 
 14  | [[Couple's Budgeting App]]                        | 10
 15  | [[Pickleball Court Reviewing App]]                | 8
 16  | [[Property Management Assistant]]                 | 3
-17  | [[Better Way of Doing Programming Interviews]]      | 2
+17  | [[Better Way of Doing Programming Interviews]]      | 3
 18  | [[Skull King Score Keeper App ]] | 6
 19  | [[A Second hand Marketplace]]                     | 5
 20  | [[Open World Game - Explore Utah Valley]]           | 1
