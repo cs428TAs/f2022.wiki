@@ -42,5 +42,5 @@ After the deadline for proposals are in, students will put their names on lists 
 18  | [[Skull King Score Keeper App ]] | 6
 19  | [[A Second hand Marketplace]]                     | 5
 20  | [[Open World Game - Explore Utah Valley]]           | 1
-21  | [[Board Game PC Adaptation]]                      | 2
+21  | [[Board Game PC Adaptation]]                      | 3
 22  | [[ArtU (Bob Ross But More)]]                      | 5
