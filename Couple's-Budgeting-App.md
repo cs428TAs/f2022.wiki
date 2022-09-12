@@ -26,4 +26,5 @@ Josh Belot
 Carlos Evelo,
 Ameilya Monson,
 Jared Strong,
-Eliza Hales
+Eliza Hales,
+Jarod Searle
