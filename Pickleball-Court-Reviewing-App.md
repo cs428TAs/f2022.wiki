@@ -8,7 +8,7 @@ Trav Feller,
 Nolan Barry,
 Ignacio R. de Almeida,
 Joshua Higgins,
-Brandon Vinh Le
+Brandon Vinh Le,
 Carlos Evelo,
 Bryce Collins,
 Ameilya Monson,
