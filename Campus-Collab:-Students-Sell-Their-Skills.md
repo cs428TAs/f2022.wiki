@@ -18,3 +18,4 @@ An app where university students can connect, collaborate, and offer their skill
 * Tammy Farnsworth (tamsonfarns@gmail.com)
 * Bryce Collins (brycedustincollins@gmail.com)
 * Jared Strong (strongjared@gmail.com)
+* James Dansie (james@dansie.com)
