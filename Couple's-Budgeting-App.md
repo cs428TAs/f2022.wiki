@@ -16,16 +16,8 @@ A "couple" would be able to create an account that allows them to edit/view a bu
 The overall design would be very simple and easy to navigate allowing couples a stress-free budget plan.
 
 ## Project Members:
-* Bryce Collins (brycedustincollins@gmail.com)
-
-Kye Elliott, 
-Ignacio R. de Almeida, 
-Alexis Alvarez,
-Aarohi Bhatt,
-Vigynesh Bhatt,
-Josh Belot
-Carlos Evelo,
-Ameilya Monson,
-Jared Strong,
-Eliza Hales,
-Jarod Searle
+* Bryce Collins
+* Carlos Evelo
+* Jared Strong
+* Jarod Searle
+* Brigham Whitaker
