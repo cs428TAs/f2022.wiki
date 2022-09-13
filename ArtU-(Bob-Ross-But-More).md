@@ -1,4 +1,4 @@
-# Overview
+## App Description
 Like the experience Duolingo provides for learning languages and Simply Piano provides for learning piano, ArtU will provide a module-based approach to self-expression and connection through art.
 
 ## Features to Implement During CS 428
