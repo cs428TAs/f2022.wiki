@@ -13,4 +13,11 @@ Emma Bennion, an Art BFA Major at BYU, invented this app idea and will provide l
 
 _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 
-**Interested: Eliza Hales, Trav Feller, Jeremy Lewis, Joshua Higgins, Brandon Vinh Le, Chaz Gundry, Benjamin Harden**
+** Developers: 
+- Eliza Hales
+- Travis Feller
+- Jeremy Lewis
+- Joshua Higgins
+- Brandon Vinh Le
+- Chaz Gundry
+- Benjamin Harden **
