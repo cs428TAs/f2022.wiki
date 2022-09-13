@@ -22,6 +22,8 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 - Chaz Gundry
 - Benjamin Harden
 
+## Organization Chart:
+
 ## Status Reports
 
 ## PERT and Gantt Chart
