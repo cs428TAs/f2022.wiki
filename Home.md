@@ -1,4 +1,4 @@
-1. ## Introduction
+## Introduction
 
 This wiki hosts our Kickstarter projects. After the projects have either been "funded" or "dropped," this site will hold the links to each project's Github page.
 
