@@ -24,7 +24,7 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 
 ## Org Chart
 
-![Org Chart](https://github.com/cs428TAs/f2022/wiki/ArtU-(Bob-Ross-But-More))
+[Org Chart](https://github.com/cs428TAs/f2022/files/9553403/Org.Chart.pdf)
 
 ## Status Reports
 
