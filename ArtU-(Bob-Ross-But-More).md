@@ -24,8 +24,6 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 
 ## Organization Chart
 
-[Org Chart.pdf](https://github.com/cs428TAs/f2022/files/9553370/Org.Chart.pdf)
-
 ## Status Reports
 
 ## PERT and Gantt Chart
