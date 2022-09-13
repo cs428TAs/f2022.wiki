@@ -1,4 +1,4 @@
-## App Description
+# Overview
 Like the experience Duolingo provides for learning languages and Simply Piano provides for learning piano, ArtU will provide a module-based approach to self-expression and connection through art.
 
 ## Features to Implement During CS 428
@@ -21,3 +21,11 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 - Brandon Vinh Le
 - Chaz Gundry
 - Benjamin Harden
+
+## Status Reports
+
+## PERT and Gantt Chart
+
+## Design Document
+
+## Test Plan
