@@ -21,3 +21,9 @@ The overall design would be very simple and easy to navigate allowing couples a 
 * Jared Strong
 * Jarod Searle
 * Brigham Whitaker
+
+## Organization Chart
+
+## Project Requirments
+
+## Status Reports
