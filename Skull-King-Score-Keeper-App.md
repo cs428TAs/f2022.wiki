@@ -14,9 +14,4 @@ The Minimum Viable Product of this app would let you create players, take the be
 
 
 # Team Members:
-Blake Jensen,  
-Britton Player,
-Corban Anderson, 
-Ignacio R. de Almeida
-Josh Belot,
-Samuel Hunter
+Blake Jensen, Britton Player, Corban Anderson, Ignacio R. de AlmeidaJosh Belot, Samuel Hunter
