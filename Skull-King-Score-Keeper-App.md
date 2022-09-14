@@ -1,5 +1,5 @@
 ## App Description:
-Cross Platform App developed using Flutter to keep score at the Board Game Skull King.
+Cross Platform App developed using Flutter to keep the score at the Board Game Skull King.
 
 ## Skull King Description:
 Skull King is a trick-taking game similar to "Wizard", "Euchre", and "Spades", with players needing to state how many tricks they think they'll win each round. A unique element of this game is that bidding takes place simultaneously, leading to rounds that are sometimes over, or under-bid. As players must win the exact number of tricks that they bid to earn points, winning too many tricks is just as bad as winning too few and this leads to an intense competition where losing a trick can be as exciting as winning one.
