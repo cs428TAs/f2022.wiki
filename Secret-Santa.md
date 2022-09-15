@@ -11,8 +11,8 @@ Tammy Farnsworth,
 Alexis Alvarez, Ameilya Monson
 
 #### Members:
-* Nolan Barry,
-* Tammy Farnsworth,
-* Alexis Alvarez,
-* Ameilya Monson,
+* Nolan Barry
+* Tammy Farnsworth
+* Alexis Alvarez
+* Ameilya Monson
 * Jared Curtis
