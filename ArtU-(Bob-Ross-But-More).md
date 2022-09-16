@@ -4,8 +4,9 @@ Like the experience Duolingo provides for learning languages and Simply Piano pr
 ## Features to Implement During CS 428
 Similar to the Simply Piano app, a horizontal layout will feature 3 menu icons on the left: Expression, Gallery, Skills (top to bottom). The Expression and Skills pages are both reminiscent of the Duolingo and Simply Piano apps with modules containing 5 to 7 lessons each.
 * Expression: Modules on this page will be successively unlocked with completion of previous modules, similar to Duolingo and Simply Piano.
-* Gallery: This page will be filtered to the user's artwork by default and will provide the option to switch from "My Gallery" to "Shared Gallery" to view other users' artwork as well.
+* Gallery: This page will be filtered to the user's artwork by default and will provide the option to switch from "My Gallery" to "Shared Gallery" to view other users' artwork as well. An upload icon shown in the "My Gallery" view, which will allow the users to import photos of their art.
 * Skills: All modules on this page will be unlocked from the beginning and will include content geared towards specific skills (i.e. color theory, elements of design, observational drawing).
+* Upload: 
 
 ## Personal Statement From the Inventor
 Emma Bennion, an Art BFA Major at BYU, invented this app idea and will provide lesson content. She explains her motivation behind the idea as follows,
