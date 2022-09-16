@@ -26,7 +26,7 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Infernal Paladin - A Souls-like 2D Platformer]] | 5
 6   | [[Empyrean Tactics - A Turn-based Strategy Game]] | 4
 7   | [[BYU-Branded Malware]]                           | 5
-8   | [[Campus Collab: Students Sell Their Skills]]     | 9
+8   | [[Campus Collab: Students Sell Their Skills]]     | 7
 9   | [[Spaceship Game with Unique Control/Input Mechanisms]]           | 3
 10  | [[Self Reliance Personal Finances Companion App]] | 3
 11  | [[Secret Santa]]                                  | 5
