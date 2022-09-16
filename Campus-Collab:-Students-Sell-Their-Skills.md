@@ -16,3 +16,4 @@ An app where university students can connect, collaborate, and offer their skill
 * Jax Matthews (jxsmatthews@gmail.com)
 * Kai Chen (00kaichen@gmail.com)
 * Jared Barker (jaredbarker99@gmail.com)
+* James Dansie (james@dansie.com)
