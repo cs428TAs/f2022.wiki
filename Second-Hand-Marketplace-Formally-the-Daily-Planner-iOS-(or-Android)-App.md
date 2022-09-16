@@ -1,8 +1,8 @@
-******Problem******
+## Problem
 
 I'm a new grad student at BYU and one of the things that really fazed me in the first week was the absence of a secondhand marketplace. As students we aim to live frugally and reuse/recycle is one of the cornerstones of living frugally. There is an existing marketplace on Facebook but it's unstructured and difficult to navigate/find what you're looking for. For the buyer, it's difficult to make out if the posting is still available and what condition the product is in. For the seller, it is difficult to keep track of messages from potential buyers. 
 
-******Solution******
+## Solution
 
 An App/WebApp with verified users (BYU ID at first, can later be extended to accommodate other use cases). 
 
