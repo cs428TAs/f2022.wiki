@@ -27,9 +27,9 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 
 ![Org Chart](https://user-images.githubusercontent.com/72838979/189804908-89fe15f5-cc93-42b5-af6e-4603e813c32b.jpg)
 
-## Project Requirements
-
 ## Status Reports
+
+## Project Requirements
 
 ## PERT and Gantt Chart
 
