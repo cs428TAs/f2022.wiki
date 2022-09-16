@@ -22,7 +22,7 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
-4   | [[Daily Planner iOS (or Android) App]]            | 4
+4   | [[Second Hand Marketplace formally Daily Planner iOS (or Android) App]]            | 4
 5   | [[Infernal Paladin - A Souls-like 2D Platformer]] | 5
 6   | [[Empyrean Tactics - A Turn-based Strategy Game]] | 4
 7   | [[BYU-Branded Malware]]                           | 5
