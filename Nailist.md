@@ -9,7 +9,7 @@ It is a social media platform for Nail Art shops. Convenient promotion tools for
 4. Search by tags
 
 ## Members
-Jeonghaeng Heo
-Inoh Pak
-SeJeong Jeon
-Jongwoo Lim
+1. Jeonghaeng Heo
+2. Inoh Pak
+3. SeJeong Jeon
+4. Jongwoo Lim
