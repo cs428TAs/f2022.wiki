@@ -41,4 +41,4 @@ After the deadline for proposals are in, students will put their names on lists 
 20  | [[Open World Game - Explore Utah Valley]]           | 1
 21  | [[Board Game PC Adaptation]]                      | 3
 22  | [[ArtU (Bob Ross But More)]]                      | 7
-23  | [[Nailist]]
+23  | [[Nailist]] | 4
