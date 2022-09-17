@@ -31,6 +31,6 @@ Proposed by - Vigynesh Bhatt
 
 ## Organization Chart
 
-## Project Requirments
+## Project Requirements
 
 ## Status Reports
