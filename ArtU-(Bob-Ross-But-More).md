@@ -14,8 +14,6 @@ Emma Bennion, an Art BFA Major at BYU, invented this app idea and will provide l
 
 _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 
-## Project Requirements
-
 ## Developers
 - Eliza Hales
 - Travis Feller
@@ -28,6 +26,8 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 ## Org Chart
 
 ![Org Chart](https://user-images.githubusercontent.com/72838979/191106061-a535e5db-6e2d-4c0a-871e-b721869ed42d.png)
+
+## Project Requirements
 
 ## Status Reports
 
