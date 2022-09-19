@@ -41,14 +41,18 @@ Chief Architect
 * Design front and back end communication
 * Decide on technology to be used for project
 * Ensure software is consistent for whole project
+
 Project Manager
 * Collect information and turn in status report each week
 * Coordinate creation of weekly deliverables
 * Make sure project is on track and assign tasks
+
 Front End Developer
 * Create front end website to display information for secret santa games
+
 Back End Developer
 * Create database and APIs for users to access their secret santa games
+
 Full Stack Developer
 * Coordinate with both front and back end developers to ensure front and back end communicate correctly
 * Assist front and back end on delayed tasks
