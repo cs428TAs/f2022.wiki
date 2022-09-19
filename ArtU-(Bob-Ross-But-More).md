@@ -27,7 +27,7 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 
 ## Org Chart
 
-![Org Chart](https://user-images.githubusercontent.com/72838979/189804908-89fe15f5-cc93-42b5-af6e-4603e813c32b.jpg)
+![Org Chart](https://user-images.githubusercontent.com/72838979/191106061-a535e5db-6e2d-4c0a-871e-b721869ed42d.png)
 
 ## Status Reports
 
