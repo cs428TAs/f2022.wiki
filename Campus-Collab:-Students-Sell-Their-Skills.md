@@ -30,7 +30,7 @@ Plenty of university students studying computer science struggle to find ways to
 
 ### Deliverables
 <ol>
-     <li> <a href="https://github.com/cs428TAs/f2022/wiki/Campus-Collab%3A-Students-Sell-Their-Skills"> Org Chart </a> </li>
+     <li> <a href="https://docs.google.com/document/d/1Nf7gPmz9mC7UIShAdaVasEhPt4qMcRXXdmU90_GzHQw/edit"> Org Chart/Project Roles </a> </li>
      <li> <a href="https://docs.google.com/document/d/170zOPQp4766lEkjjKZ5hrjh5NuPtPgdnDJS2AYDzMwE/edit"> Project Requirements </a> </li>
      <li> <a href="https://github.com/cs428TAs/f2022/wiki/Campus-Collab%3A-Students-Sell-Their-Skills"> PERT Chart </a> </li>
      <li> <a href="https://github.com/cs428TAs/f2022/wiki/Campus-Collab%3A-Students-Sell-Their-Skills"> Gantt Chart </a> </li>
