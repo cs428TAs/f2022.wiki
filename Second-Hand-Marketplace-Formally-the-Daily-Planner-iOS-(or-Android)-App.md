@@ -30,7 +30,7 @@ Proposed by - Vigynesh Bhatt
 * Tyler Little
 
 ## Organization Chart
-
+[Responsibilities Doc / Org Chart](https://docs.google.com/document/d/1wBtdL6IwyCOT4f2n2DAXADx-UnbUhDPCDUsmpiCRyI0/edit?usp=sharing)
 ## Project Requirements
 
 ## Status Reports
