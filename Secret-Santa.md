@@ -48,10 +48,12 @@ Project Manager
 * Make sure project is on track and assign tasks
 
 Front End Developer
-* Create front end website to display information for secret santa games
+* Design user friendly website for creation and management of secret santa games
+* Create website to display information for secret santa games
 
 Back End Developer
-* Create database and APIs for users to access their secret santa games
+* Create database to store secret santa game and user information
+* Create APIs to access database
 
 Full Stack Developer
 * Coordinate with both front and back end developers to ensure front and back end communicate correctly
