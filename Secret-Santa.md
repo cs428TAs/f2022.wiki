@@ -15,7 +15,7 @@ There is some extra work to be done on the basic design (not everyone in a famil
 Architect: Nolan Barry  
 Project Manager: Alexis Alvarez
 
-## Suggested Features
+#### Suggested Features
 * Games are hosted by a single person
 * Games have randomly generated add codes other users can use to join the game
 * Users can join using a OTP with an email/phone
@@ -35,3 +35,20 @@ Project Manager: Alexis Alvarez
 ### Org Chart
 
 [CS428 Org Chart.pdf](https://github.com/cs428TAs/f2022/files/9602613/CS428.Org.Chart.pdf)
+
+### Roles and Responsibilities
+Chief Architect
+* Design front and back end communication
+* Decide on technology to be used for project
+* Ensure software is consistent for whole project
+Project Manager
+* Collect information and turn in status report each week
+* Coordinate creation of weekly deliverables
+* Make sure project is on track and assign tasks
+Front End Developer
+* Create front end website to display information for secret santa games
+Back End Developer
+* Create database and APIs for users to access their secret santa games
+Full Stack Developer
+* Coordinate with both front and back end developers to ensure front and back end communicate correctly
+* Assist front and back end on delayed tasks
