@@ -31,3 +31,7 @@ Project Manager: Alexis Alvarez
 * Host can set and change the date and time of the gift exchange
 * Date of exchange is visible to all players
 * Notifications/Reminders get sent out to all players as the date of the gift exchange gets close
+
+### Org Chart
+
+[CS428 Org Chart.pdf](https://github.com/cs428TAs/f2022/files/9602613/CS428.Org.Chart.pdf)
