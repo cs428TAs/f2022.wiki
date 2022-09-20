@@ -23,7 +23,7 @@ The overall design would be very simple and easy to navigate allowing couples a 
 * Brigham Whitaker
 
 ## Organization Chart
-[Blank diagram.pdf](https://github.com/cs428TAs/f2022/files/9608574/Blank.diagram.pdf)
+![Blank diagram](https://user-images.githubusercontent.com/63213570/191286458-54277024-0f2c-438e-9647-37e44a74a395.png)
 
 ## Project Requirments
 
