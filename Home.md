@@ -22,23 +22,12 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
-4   | [Secondhand Marketplace (formerly the Daily Planner App)](wiki/Secondhand-Marketplace) | 4
-5   | [[Infernal Paladin - A Souls-like 2D Platformer]] | 5
-6   | [[Empyrean Tactics - A Turn-based Strategy Game]] | 4
 7   | [[BYU-Branded Malware]]                           | 5
 8   | [[Campus Collab: Students Sell Their Skills]]     | 7
-9   | [[Spaceship Game with Unique Control/Input Mechanisms]]           | 3
-10  | [[Self Reliance Personal Finances Companion App]] | 3
 11  | [[Secret Santa]]                                  | 5
 12  | [[Financial Advisor Assistant]]                   | 1
-13  | [[Dobbulquartz: Another Turn Based Strategy Game]]| 2
 14  | [[Couple's Budgeting App]]                        | 5
-15  | [[Pickleball Court Reviewing App]]                | 8
-16  | [[Property Management Assistant]]                 | 3
-17  | [[Better Way of Doing Programming Interviews]]      | 3
 18  | [[Skull King Score Keeper App ]] | 6
 19  | [[A Second hand Marketplace]]                     | 5
-20  | [[Open World Game - Explore Utah Valley]]           | 1
-21  | [[Board Game PC Adaptation]]                      | 3
 22  | [[ArtU (Bob Ross But More)]]                      | 7
 23  | [[Nailist]] | 4
