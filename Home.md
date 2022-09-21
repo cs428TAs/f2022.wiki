@@ -22,12 +22,11 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
-7   | [[BYU-Branded Malware]]                           | 5
-8   | [[Campus Collab: Students Sell Their Skills]]     | 7
+7   | [[BYU-Branded Malware]]                           | 4
+8   | [[Campus Collab: Students Sell Their Skills]]     | 6
 11  | [[Secret Santa]]                                  | 5
-12  | [[Financial Advisor Assistant]]                   | 1
 14  | [[Couple's Budgeting App]]                        | 5
-18  | [[Skull King Score Keeper App ]] | 6
-19  | [[Secondhand Marketplace]]                     | 5
+18  | [[Skull King Score Keeper App ]]                  | 6
+19  | [[Secondhand Marketplace]]                        | 4
 22  | [[ArtU (Bob Ross But More)]]                      | 7
-23  | [[Nailist]] | 4
+23  | [[Nailist]]                                       | 4
