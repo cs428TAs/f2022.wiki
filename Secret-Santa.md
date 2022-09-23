@@ -15,23 +15,6 @@ There is some extra work to be done on the basic design (not everyone in a famil
 Architect: Nolan Barry  
 Project Manager: Alexis Alvarez
 
-#### Suggested Features
-* Games are hosted by a single person
-* Games have randomly generated add codes other users can use to join the game
-* Users can join using a OTP with an email/phone
-* Multiple accounts can be connected to one email/phone to allow parents to add their children
-* When host chooses to start game, secret santa assignments are made and texts/emails are sent to the appropriate users
-* Hosts can set rules for secret santa assignments (not let one player be assigned another specific player) 
-* Players in a game can create wishlists or lists of interests
-* Secret Santas can anonymously message their assigned gift recipient
-* A single account can be in more than one game simultaneously
-* Host has the option to manually assign some or all secret santas
-* Host has option to change phone numbers/emails for account recovery
-* Players get notifications if their gift recipients update their wish list
-* Host can set and change the date and time of the gift exchange
-* Date of exchange is visible to all players
-* Notifications/Reminders get sent out to all players as the date of the gift exchange gets close
-
 ### Org Chart
 
 [CS428 Org Chart.pdf](https://github.com/cs428TAs/f2022/files/9602613/CS428.Org.Chart.pdf)
@@ -58,3 +41,6 @@ Back End Developer
 Full Stack Developer
 * Coordinate with both front and back end developers to ensure front and back end communicate correctly
 * Assist front and back end on delayed tasks
+
+### Status Reports
+[September 24 Report](https://docs.google.com/spreadsheets/d/17ebsTLPsEwV4urYTQZ6fItEsDamJwBTm/edit?usp=sharing&ouid=117187401788081882486&rtpof=true&sd=true)
