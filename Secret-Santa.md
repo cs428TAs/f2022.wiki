@@ -15,11 +15,11 @@ There is some extra work to be done on the basic design (not everyone in a famil
 Architect: Nolan Barry  
 Project Manager: Alexis Alvarez
 
-### Org Chart
+## Org Chart
 
 [CS428 Org Chart.pdf](https://github.com/cs428TAs/f2022/files/9602613/CS428.Org.Chart.pdf)
 
-### Roles and Responsibilities
+## Roles and Responsibilities
 Chief Architect
 * Design front and back end communication
 * Decide on technology to be used for project
@@ -42,5 +42,5 @@ Full Stack Developer
 * Coordinate with both front and back end developers to ensure front and back end communicate correctly
 * Assist front and back end on delayed tasks
 
-### Status Reports
+## Status Reports
 [September 24 Report](https://docs.google.com/spreadsheets/d/17ebsTLPsEwV4urYTQZ6fItEsDamJwBTm/edit?usp=sharing&ouid=117187401788081882486&rtpof=true&sd=true)
