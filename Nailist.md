@@ -13,3 +13,36 @@ It is a social media platform for Nail Art shops. Convenient promotion tools for
 2. Inoh Pak
 3. SeJeong Jeon
 4. Jongwoo Lim
+
+## Org Chart
+<img width="776" alt="Screen Shot 2022-09-23 at 8 07 10 PM" src="https://user-images.githubusercontent.com/59632133/192075530-d4aa80ce-33c1-49a4-a351-77efbc410300.png">
+We have a total of three sections. Management, Full Stack(frontend and backend), and Service. Management is consist of the Project Manager and Cheif Architect. Full Stack is consist of a Developer and Database Manager. Service is consist of a Designer and Technical Writer. We have not divided developers into frontend and backend. We have agreed to work on both for every person.
+
+## Roles
+Project Manager (Inoh Pak):
+* Manager communication between developers and a designer.
+* Responsible to work with the Chief Architect. Keep things done on time.
+
+Chief Architect (Jeonghaeng Heo):
+* Communicate directly with team members and project manager.
+* Make a decision on a final design.
+
+Full Stack Developer (Whole team):
+* Design a user-friendly mobile app in Flutter using Dart
+* Implement each different screen in Nailist mobile app
+* Create a Database to store each login id and password of the users
+* Follow counts are stored in the Database, pictures, and so on...
+* Implement Firebase for the Database
+
+Database Manager (Jongwoo Lim):
+* Responsible for developing and maintaining on organization's systems that store and organize data for companies.
+* Responsible for making software secure.
+
+Designer (Jongwoo Lim):
+* Make a design for each screen in a mobile app.
+* Make sure to have great communication with developers to fulfill the design.
+
+Technical Writer (Sejeong Jeon):
+* Develop product manuals, how to guides, website help sections, journal articles, and other content that distills technical information with clarity
+
+
