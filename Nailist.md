@@ -16,6 +16,7 @@ It is a social media platform for Nail Art shops. Convenient promotion tools for
 
 ## Org Chart
 <img width="776" alt="Screen Shot 2022-09-23 at 8 07 10 PM" src="https://user-images.githubusercontent.com/59632133/192075530-d4aa80ce-33c1-49a4-a351-77efbc410300.png">
+
 We have a total of three sections. Management, Full Stack(frontend and backend), and Service. Management is consist of the Project Manager and Cheif Architect. Full Stack is consist of a Developer and Database Manager. Service is consist of a Designer and Technical Writer. We have not divided developers into frontend and backend. We have agreed to work on both for every person.
 
 ## Roles
