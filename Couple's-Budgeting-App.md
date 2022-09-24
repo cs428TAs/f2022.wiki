@@ -30,7 +30,7 @@ The overall design would be very simple and easy to navigate allowing couples a 
 ## Project Requirements
 
 ## Organization Chart
-<img src=https://user-images.githubusercontent.com/63213570/191286458-54277024-0f2c-438e-9647-37e44a74a395.png width="500">
+<img src=https://user-images.githubusercontent.com/63213570/192112670-56022ba0-076e-4f83-87a4-42326261a156.png width="500">
 
 ## Roles and Responsibilities
 
