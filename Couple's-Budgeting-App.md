@@ -38,24 +38,24 @@ The overall design would be very simple and easy to navigate allowing couples a 
 * Update weekly status reports
 * Keep Wiki up to date
 * Research and Development
-* Help team members when help is requested
+* Assist team members when necessary
 
 ### Jared Strong (Chief Architect) 
-* 
-*
-*
+* Design the app architecture on a high-level
+* Review pull requests
+* Assist team members when necessary
 
 ### Brigham Whitaker (UI/UX Developer)
-*
-*
-*
+* Prototype design
+* Develop front-end code with architect's designs
+* Communicate with API developer for back-end connections
 
 ### Carlos Evelo (API Developer)
-*
-*
-*
+* Communicate with UI/UX developer on front-end connections
+* Database Admin
+* Authentication Admin
 
 ### Jarod Searle (QA Developer)
-*
-* 
-*
+* Provide feedback on application
+* Checks code quality and verifies that it is production ready
+* Develop integration tests for application
