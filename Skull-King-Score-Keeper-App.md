@@ -22,3 +22,8 @@ Blake Jensen, Britton Player, Corban Anderson, Ignacio R. de Almeida, Josh Belot
 ## Org Chart:
 [Org Chart.pdf](https://github.com/cs428TAs/f2022/files/9639170/Org.Chart.pdf)
 
+## Status Report 1:
+[CS428-weekly-status-report week 917-23.xlsx - Status Report.pdf](https://github.com/cs428TAs/f2022/files/9639725/CS428-weekly-status-report.week.917-23.xlsx.-.Status.Report.pdf)
+
+
+
