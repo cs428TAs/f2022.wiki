@@ -21,3 +21,4 @@ Blake Jensen, Britton Player, Corban Anderson, Ignacio R. de Almeida, Josh Belot
 
 ## Org Chart:
 [Org Chart.pdf](https://github.com/cs428TAs/f2022/files/9639170/Org.Chart.pdf)
+
