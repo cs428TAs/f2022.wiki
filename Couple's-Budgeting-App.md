@@ -25,8 +25,33 @@ The overall design would be very simple and easy to navigate allowing couples a 
 ## Organization Chart
 <img src=https://user-images.githubusercontent.com/63213570/191286458-54277024-0f2c-438e-9647-37e44a74a395.png width="500">
 
-### Role Responsibilities
+## Roles and Responsibilities
 
+### Bryce Collins (Project Manager)
+* Update weekly status reports
+* Keep Wiki up to date
+* Research and Development
+* Help team members when help is requested
+
+### Jared Strong (Chief Architect) 
+* 
+*
+*
+
+### Brigham Whitaker (UI/UX Developer)
+*
+*
+*
+
+### Carlos Evelo (API Developer)
+*
+*
+*
+
+### Jarod Searle (QA Developer)
+*
+* 
+*
 
 ## Project Requirements
 
