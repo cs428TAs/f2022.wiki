@@ -18,3 +18,6 @@ The Minimum Viable Product of this app would let you create players, take the be
 
 ## Team Members:
 Blake Jensen, Britton Player, Corban Anderson, Ignacio R. de Almeida, Josh Belot, Samuel Hunter
+
+## Org Chart:
+[Org Chart.pdf](https://github.com/cs428TAs/f2022/files/9639170/Org.Chart.pdf)
