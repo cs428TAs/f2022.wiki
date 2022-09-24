@@ -23,8 +23,8 @@ The overall design would be very simple and easy to navigate allowing couples a 
 * Brigham Whitaker
 
 ## Status Reports
-<a href=https://docs.google.com/spreadsheets/d/1Va-gWS8bbJoIGEk-7STY6Nwbw46lgWxv/edit?usp=sharing&ouid=107250717308352717984&rtpof=true&sd=true>
-link text</a>
+
+[Status Report #1](https://docs.google.com/spreadsheets/d/1Va-gWS8bbJoIGEk-7STY6Nwbw46lgWxv/edit usp=sharing&ouid=107250717308352717984&rtpof=true&sd=true)
 
 
 ## Project Requirements
