@@ -15,13 +15,6 @@ A "couple" would be able to create an account that allows them to edit/view a bu
 
 The overall design would be very simple and easy to navigate allowing couples a stress-free budget plan.
 
-## Project Members:
-* Bryce Collins
-* Carlos Evelo
-* Jared Strong
-* Jarod Searle
-* Brigham Whitaker
-
 ## Status Reports
 
 [Status Report #1](https://docs.google.com/spreadsheets/d/1Va-gWS8bbJoIGEk-7STY6Nwbw46lgWxv/edit?usp=sharing&ouid=107250717308352717984&rtpof=true&sd=true)
@@ -59,3 +52,10 @@ The overall design would be very simple and easy to navigate allowing couples a 
 * Provide feedback on application
 * Checks code quality and verifies that it is production ready
 * Develop integration tests for application
+
+## Project Members:
+* Bryce Collins
+* Carlos Evelo
+* Jared Strong
+* Jarod Searle
+* Brigham Whitaker
