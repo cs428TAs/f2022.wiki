@@ -1,10 +1,10 @@
-## Problem:
+## Problem
 Most budgeting apps are great for a single user but don't have a strong feature set to support a joint user experience.
 
-## Solution:
+## Solution
 Create an app that is built around the idea of supporting a "couples" budget.
 
-## Design:
+## Design
 A "couple" would be able to create an account that allows them to edit/view a budget together.  The account would allow for bill reminders, savings goals, and income/expense tracking.
 
 * **Bill Reminders:** Send a notification to both users when the due date of a bill approaches and send a notification when a bill is paid.
