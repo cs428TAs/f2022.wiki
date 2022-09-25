@@ -31,7 +31,7 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 ## Project Requirements
 
 ## Status Reports
-![Status report 1 (9/24)](https://docs.google.com/spreadsheets/d/1eblHrxumXEHMwFehZtdGlZqEujpCLJ4OZoF3uF4PowE/edit#gid=0)
+[Status report 1 (9/24)](https://docs.google.com/spreadsheets/d/1eblHrxumXEHMwFehZtdGlZqEujpCLJ4OZoF3uF4PowE/edit#gid=0)
 
 ## PERT and Gantt Chart
 
