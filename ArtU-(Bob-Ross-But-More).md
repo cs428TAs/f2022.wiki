@@ -25,7 +25,8 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 
 ## Org Chart and Roles & Responsibilities
 
-![Org Chart](https://user-images.githubusercontent.com/72838979/191106061-a535e5db-6e2d-4c0a-871e-b721869ed42d.png)
+<img width="1398" alt="Screen Shot 2022-09-26 at 2 46 15 PM" src="https://user-images.githubusercontent.com/72838979/192377097-b99cd860-5bd7-4244-8565-f2b628ce8340.png">
+
 <img width="300" alt="Roles and Responsibilities" src="https://user-images.githubusercontent.com/104784052/191126351-523ee059-f0bb-4207-8b10-46a81242234f.png">
 
 ## Project Requirements
