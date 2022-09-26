@@ -34,3 +34,4 @@ Proposed by - Vigynesh Bhatt
 ## Project Requirements
 
 ## Status Reports
+[Status Reports](https://drive.google.com/drive/folders/1Ti8UNU6CuapvRiSypYGzJQSBpzgc4l3C?usp=sharing)
