@@ -33,7 +33,8 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 
 ## Project Requirements
 
-- [Project Requirements](https://docs.google.com/document/d/1Zjk-cYy-OsYuva9HnTlnXYWRe7nxF5hbZzNqDEr9w5U/edit)
+- [Project Requirements](https://docs.google.com/document/d/1Zjk-cYy-OsYuva9HnTlnXYWRe7nxF5hbZzNqDEr9w5U)
+- [Style Guide](https://docs.google.com/document/d/1B0NjwvZpJSvGPrFYK8tlYpTpVfT6JjuySxmRTqnWMlU)
 
 ## Status Reports
 
