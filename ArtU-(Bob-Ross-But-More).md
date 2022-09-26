@@ -23,9 +23,11 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 - Chaz Gundry
 - Benjamin Harden
 
-## Org Chart and Roles & Responsibilities
+## Org Chart
 
 <img width="1398" alt="Screen Shot 2022-09-26 at 2 46 15 PM" src="https://user-images.githubusercontent.com/72838979/192377097-b99cd860-5bd7-4244-8565-f2b628ce8340.png">
+
+## Roles and Responsibilities
 
 <img width="869" alt="Screen Shot 2022-09-26 at 2 47 37 PM" src="https://user-images.githubusercontent.com/72838979/192377352-2bea0c2f-796b-48c6-8f81-07aeba2137f9.png">
 
