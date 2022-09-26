@@ -20,7 +20,7 @@ The overall design would be very simple and easy to navigate allowing couples a 
 [Status Report #1 (September 24)](https://docs.google.com/spreadsheets/d/1Va-gWS8bbJoIGEk-7STY6Nwbw46lgWxv/edit?usp=sharing&ouid=107250717308352717984&rtpof=true&sd=true)
 
 
-## Deliverables
+## Deliverables :paperclip:
 [Project Requirements](https://docs.google.com/document/d/1x3ESrO6RYVP_Lr6niphhsli6-6xOOloy-MQBWEDgKsY/edit?usp=sharing)
 
 ## Organization Chart
