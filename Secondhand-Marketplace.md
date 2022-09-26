@@ -35,3 +35,6 @@ Proposed by - Vigynesh Bhatt
 
 ## Status Reports
 [Status Reports](https://drive.google.com/drive/folders/1Ti8UNU6CuapvRiSypYGzJQSBpzgc4l3C?usp=sharing)
+
+## Git Repository
+https://github.com/JstnMcBrd/CS-428-Second-Hand-Marketplace
