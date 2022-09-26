@@ -15,7 +15,7 @@ A "couple" would be able to create an account that allows them to edit/view a bu
 
 The overall design would be very simple and easy to navigate allowing couples a stress-free budget plan.
 
-## Status Reports
+## Status Reports :page_with_curl:
 
 [Status Report #1 (September 24)](https://docs.google.com/spreadsheets/d/1Va-gWS8bbJoIGEk-7STY6Nwbw46lgWxv/edit?usp=sharing&ouid=107250717308352717984&rtpof=true&sd=true)
 
