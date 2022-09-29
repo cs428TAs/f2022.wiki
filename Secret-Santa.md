@@ -19,6 +19,10 @@ Project Manager: Alexis Alvarez
 
 [CS428 Org Chart.pdf](https://github.com/cs428TAs/f2022/files/9602613/CS428.Org.Chart.pdf)
 
+## Status Reports
+[September 24 Report](https://docs.google.com/spreadsheets/d/17ebsTLPsEwV4urYTQZ6fItEsDamJwBTm/edit?usp=sharing&ouid=117187401788081882486&rtpof=true&sd=true)
+[October 1 Report](https://docs.google.com/spreadsheets/d/10GVr9RAQwKdFaIIYyeL8SOtPmScAF6D1/edit?usp=sharing&ouid=117187401788081882486&rtpof=true&sd=true)
+
 ## Roles and Responsibilities
 Chief Architect
 * Design front and back end communication
@@ -41,9 +45,6 @@ Back End Developer
 Full Stack Developer
 * Coordinate with both front and back end developers to ensure front and back end communicate correctly
 * Assist front and back end on delayed tasks
-
-## Status Reports
-[September 24 Report](https://docs.google.com/spreadsheets/d/17ebsTLPsEwV4urYTQZ6fItEsDamJwBTm/edit?usp=sharing&ouid=117187401788081882486&rtpof=true&sd=true)
 
 ### See Also
 - [Repository](https://github.com/nolanbarry/secret-santa)
