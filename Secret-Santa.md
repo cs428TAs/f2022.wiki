@@ -47,6 +47,9 @@ Full Stack Developer
 * Coordinate with both front and back end developers to ensure front and back end communicate correctly
 * Assist front and back end on delayed tasks
 
+## Requirements Document
+[Requirements Document](https://docs.google.com/document/d/1tmlBzpMF7Q0Mf_KrCUo8f1STD8lLopquWj4pFAKrbyA/edit?usp=sharing)
+
 ### See Also
 - [Repository](https://github.com/nolanbarry/secret-santa)
 
