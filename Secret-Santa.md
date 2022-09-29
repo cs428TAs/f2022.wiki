@@ -44,3 +44,7 @@ Full Stack Developer
 
 ## Status Reports
 [September 24 Report](https://docs.google.com/spreadsheets/d/17ebsTLPsEwV4urYTQZ6fItEsDamJwBTm/edit?usp=sharing&ouid=117187401788081882486&rtpof=true&sd=true)
+
+### See Also
+- [Repository](https://github.com/nolanbarry/secret-santa)
+
