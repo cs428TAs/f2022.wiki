@@ -21,6 +21,7 @@ Project Manager: Alexis Alvarez
 
 ## Status Reports
 [September 24 Report](https://docs.google.com/spreadsheets/d/17ebsTLPsEwV4urYTQZ6fItEsDamJwBTm/edit?usp=sharing&ouid=117187401788081882486&rtpof=true&sd=true)
+
 [October 1 Report](https://docs.google.com/spreadsheets/d/10GVr9RAQwKdFaIIYyeL8SOtPmScAF6D1/edit?usp=sharing&ouid=117187401788081882486&rtpof=true&sd=true)
 
 ## Roles and Responsibilities
