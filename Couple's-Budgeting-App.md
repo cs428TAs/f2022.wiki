@@ -19,7 +19,7 @@ The overall design would be very simple and easy to navigate allowing couples a 
 
 [Status Report #1 (September 24)](https://docs.google.com/spreadsheets/d/1Va-gWS8bbJoIGEk-7STY6Nwbw46lgWxv/edit?usp=sharing&ouid=107250717308352717984&rtpof=true&sd=true)
 
-[Status Report #2 (October 1) Pending](https://docs.google.com/spreadsheets/d/12yxIu28SDCUYZ4-xNzqHdEL4DuBstfj_/edit?usp=sharing&ouid=107250717308352717984&rtpof=true&sd=true)
+[Status Report #2 (October 1)](https://docs.google.com/spreadsheets/d/12yxIu28SDCUYZ4-xNzqHdEL4DuBstfj_/edit?usp=sharing&ouid=107250717308352717984&rtpof=true&sd=true)
 
 
 ## Deliverables :paperclip:
