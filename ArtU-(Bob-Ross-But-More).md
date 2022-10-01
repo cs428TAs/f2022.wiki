@@ -34,7 +34,7 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 ## Project Requirements
 
 - [Project Requirements (Overview)](https://docs.google.com/document/d/1Zjk-cYy-OsYuva9HnTlnXYWRe7nxF5hbZzNqDEr9w5U)
-- [Project Requirements (Detailed description of features)](https://docs.google.com/document/d/13pzvasYbjW1Mi2bDons1DqL6CcdcEyTen0Wj1IFUZN4)
+- [Project Requirements (Detailed Description of Features)](https://docs.google.com/document/d/13pzvasYbjW1Mi2bDons1DqL6CcdcEyTen0Wj1IFUZN4)
 - [Style Guide](https://docs.google.com/document/d/1B0NjwvZpJSvGPrFYK8tlYpTpVfT6JjuySxmRTqnWMlU)
 
 ## Status Reports
