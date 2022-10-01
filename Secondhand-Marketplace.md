@@ -35,7 +35,7 @@ Proposed by - Vigynesh Bhatt
 
 ## Status Reports
 [Status Reports](https://drive.google.com/drive/folders/1Ti8UNU6CuapvRiSypYGzJQSBpzgc4l3C?usp=sharing)
-[Status Report: Oct 1 2022] (https://docs.google.com/spreadsheets/d/1gP4Uk-chflKAJBAHfpxl6ITNEIDbu3Xh/edit?usp=sharing&ouid=106035129036443190484&rtpof=true&sd=true)
+[Status Report: Oct 1 2022](https://docs.google.com/spreadsheets/d/1gP4Uk-chflKAJBAHfpxl6ITNEIDbu3Xh/edit?usp=sharing&ouid=106035129036443190484&rtpof=true&sd=true)
 
 ## Git Repository
 https://github.com/JstnMcBrd/CS-428-Second-Hand-Marketplace
