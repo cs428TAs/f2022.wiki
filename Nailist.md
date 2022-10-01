@@ -46,6 +46,10 @@ Designer (Jongwoo Lim):
 Technical Writer (Sejeong Jeon):
 * Develop product manuals, how-to guides, website help sections, journal articles, and other content that distills technical information with clarity
 
+## Status Report
+[9/23](https://docs.google.com/spreadsheets/d/1wpnjIkuSn2NhGAVBMHQ3p986afkoLQ6zTzfCvsoG_Kk/edit?usp=sharing)
+[10/1](https://docs.google.com/spreadsheets/d/1UYyll6sn-JAqN2CjAKe7gqm17Co6i9vXeGo1p4_DUlk/edit?usp=sharing)
+
 ## Requirements
 [requirements](https://docs.google.com/document/d/17Lqyi5NgzllEPlZ4yHXGYqYvQjbJtNsVVJcOLYIJBwA/edit?usp=sharing)
 
