@@ -32,7 +32,7 @@ Proposed by - Vigynesh Bhatt
 ## Organization Chart
 [Responsibilities Doc / Org Chart](https://docs.google.com/document/d/1wBtdL6IwyCOT4f2n2DAXADx-UnbUhDPCDUsmpiCRyI0/edit?usp=sharing)
 ## Project Requirements
-
+[Project Requirements Doc](https://docs.google.com/document/d/1OLHm6S534Veb97yY5fliFKhZQ_vcOVtVtuQTCSaN4wI/edit?usp=sharing)
 ## Status Reports
 * [Status Report: Sept 24 2022](https://docs.google.com/spreadsheets/d/16wlR5vKU6MXfd5a0-rTbqA3uZ_SSsDhC/edit?usp=sharing&ouid=106035129036443190484&rtpof=true&sd=true)
 * [Status Report: Oct 1 2022](https://docs.google.com/spreadsheets/d/1gP4Uk-chflKAJBAHfpxl6ITNEIDbu3Xh/edit?usp=sharing&ouid=106035129036443190484&rtpof=true&sd=true)
