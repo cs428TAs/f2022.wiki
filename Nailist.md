@@ -44,6 +44,8 @@ Designer (Jongwoo Lim):
 * Make sure to have great communication with developers to fulfill the design.
 
 Technical Writer (Sejeong Jeon):
-* Develop product manuals, how to guides, website help sections, journal articles, and other content that distills technical information with clarity
+* Develop product manuals, how-to guides, website help sections, journal articles, and other content that distills technical information with clarity
 
+## Requirements
+[requirements](https://docs.google.com/document/d/17Lqyi5NgzllEPlZ4yHXGYqYvQjbJtNsVVJcOLYIJBwA/edit?usp=sharing)
 
