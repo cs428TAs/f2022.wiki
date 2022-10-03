@@ -20,17 +20,25 @@ The Minimum Viable Product of this app would let you create players, take the be
 Blake Jensen, Britton Player, Corban Anderson, Ignacio R. de Almeida, Josh Belot, Samuel Hunter
 
 ## Org Chart:
+
 [Org Chart.pdf](https://github.com/cs428TAs/f2022/files/9639170/Org.Chart.pdf)
 
 ## Status Report 1:
+
 [CS428-weekly-status-report week 917-23.xlsx - Status Report.pdf](https://github.com/cs428TAs/f2022/files/9639725/CS428-weekly-status-report.week.917-23.xlsx.-.Status.Report.pdf)
 
 ##Requirements:
+
 [Skull King Score Keeper Requirements.docx](https://github.com/cs428TAs/f2022/files/9691358/Skull.King.Score.Keeper.Requirements.docx)
 
 ## Status Report 2:
 
 [CS428-weekly-status-report week 924-101.xlsx - Status Report.pdf](https://github.com/cs428TAs/f2022/files/9691359/CS428-weekly-status-report.week.924-101.xlsx.-.Status.Report.pdf)
+
+## Roles and Responsibilities:
+
+[Roles and Responsibilities.pdf](https://github.com/cs428TAs/f2022/files/9699702/Roles.and.Responsibilities.pdf)
+
 
 
 
