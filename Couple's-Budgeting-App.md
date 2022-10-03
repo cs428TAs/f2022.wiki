@@ -25,7 +25,7 @@ The overall design would be very simple and easy to navigate allowing couples a 
 ## Deliverables :paperclip:
 [Project Requirements](https://docs.google.com/document/d/1x3ESrO6RYVP_Lr6niphhsli6-6xOOloy-MQBWEDgKsY/edit?usp=sharing)
 
-[PERT Chart](https://lucid.app/lucidchart/52d0733e-3e17-4ed9-b144-468eeb428cf8/edit?invitationId=inv_53d6c82c-18cd-48b9-91c0-b96ef931f0b8)
+[PERT Chart](https://drive.google.com/file/d/1NfLi_znzEtsUUJgeSEm6PW9aSLRhO4uH/view?usp=sharing)
 
 ## Organization Chart
 <img src=https://user-images.githubusercontent.com/63213570/192112670-56022ba0-076e-4f83-87a4-42326261a156.png width="500">
