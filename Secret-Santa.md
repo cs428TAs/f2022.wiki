@@ -50,6 +50,9 @@ Full Stack Developer
 ## Requirements Document
 [Requirements Document](https://docs.google.com/document/d/1tmlBzpMF7Q0Mf_KrCUo8f1STD8lLopquWj4pFAKrbyA/edit?usp=sharing)
 
+## PERT and Gantt Charts
+[PERT Chart with Crit Path.pdf](https://github.com/cs428TAs/f2022/files/9701973/PERT.Chart.with.Crit.Path.pdf)
+
 ### See Also
 - [Repository](https://github.com/nolanbarry/secret-santa)
 
