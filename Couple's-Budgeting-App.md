@@ -27,6 +27,8 @@ The overall design would be very simple and easy to navigate allowing couples a 
 
 [PERT Chart](https://drive.google.com/file/d/1NfLi_znzEtsUUJgeSEm6PW9aSLRhO4uH/view?usp=sharing)
 
+[GANTT Chart](https://docs.google.com/spreadsheets/d/1T0MT4nayrH6LjiCJbDJmlO9rDRntEJnLHv0feH2BmFE/edit?usp=sharing)
+
 ## Organization Chart
 <img src=https://user-images.githubusercontent.com/63213570/192112670-56022ba0-076e-4f83-87a4-42326261a156.png width="500">
 
