@@ -32,8 +32,8 @@ Plenty of university students studying computer science struggle to find ways to
 <ol>
      <li> <a href="https://docs.google.com/document/d/1Nf7gPmz9mC7UIShAdaVasEhPt4qMcRXXdmU90_GzHQw/edit"> Org Chart/Project Roles </a> </li>
      <li> <a href="https://docs.google.com/document/d/170zOPQp4766lEkjjKZ5hrjh5NuPtPgdnDJS2AYDzMwE/edit"> Project Requirements </a> </li>
-     <li> <a href="https://github.com/cs428TAs/f2022/wiki/Campus-Collab%3A-Students-Sell-Their-Skills"> PERT Chart </a> </li>
-     <li> <a href="https://github.com/cs428TAs/f2022/wiki/Campus-Collab%3A-Students-Sell-Their-Skills"> Gantt Chart </a> </li>
+     <li> <a href="https://miro.com/app/board/uXjVPQT2-iA=/"> PERT Chart </a> </li>
+     <li> <a href="https://miro.com/app/board/uXjVPPrqUE0=/"> Gantt Chart </a> </li>
      <li> <a href="https://docs.google.com/document/d/11FUj0UNXZl1N6lZV5YUdoJeE6rU0FqBcYR0kjKWiaX8/edit"> Architecture and Design Documents </a> </li>
      <li> <a href="https://docs.google.com/document/d/1Wc6bcPRhDtMx1x1wuzXBLcvFgTYDorJ4vdqUhcCle6Y/edit"> Test Plan and SQA</a> </li>
 
