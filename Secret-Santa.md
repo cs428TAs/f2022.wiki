@@ -52,6 +52,7 @@ Full Stack Developer
 
 ## PERT and Gantt Charts
 [PERT Chart with Crit Path.pdf](https://github.com/cs428TAs/f2022/files/9701973/PERT.Chart.with.Crit.Path.pdf)
+[Gantt Chart - Google Sheets](https://docs.google.com/spreadsheets/d/1iwN2SX5XTA0WmcvSyGOwpdXTOeEC3bJS6iDWhHOnM24/edit?usp=sharing)
 
 ### See Also
 - [Repository](https://github.com/nolanbarry/secret-santa)
