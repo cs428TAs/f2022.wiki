@@ -27,7 +27,7 @@ Blake Jensen, Britton Player, Corban Anderson, Ignacio R. de Almeida, Josh Belot
 
 [CS428-weekly-status-report week 917-23.xlsx - Status Report.pdf](https://github.com/cs428TAs/f2022/files/9639725/CS428-weekly-status-report.week.917-23.xlsx.-.Status.Report.pdf)
 
-##Requirements:
+## Requirements:
 
 [Skull King Score Keeper Requirements.docx](https://github.com/cs428TAs/f2022/files/9691358/Skull.King.Score.Keeper.Requirements.docx)
 
@@ -38,6 +38,14 @@ Blake Jensen, Britton Player, Corban Anderson, Ignacio R. de Almeida, Josh Belot
 ## Roles and Responsibilities:
 
 [Roles and Responsibilities.pdf](https://github.com/cs428TAs/f2022/files/9699702/Roles.and.Responsibilities.pdf)
+
+##PERT and GANTT charts
+
+[GANTT Chart - Sheet1.pdf](https://github.com/cs428TAs/f2022/files/9739902/GANTT.Chart.-.Sheet1.pdf)
+[PERT Chart.pdf](https://github.com/cs428TAs/f2022/files/9739904/PERT.Chart.pdf)
+
+## Status Report 3:
+[CS428-weekly-status-report week 102-108.xlsx - Status Report.pdf](https://github.com/cs428TAs/f2022/files/9739905/CS428-weekly-status-report.week.102-108.xlsx.-.Status.Report.pdf)
 
 
 
