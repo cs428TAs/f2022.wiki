@@ -41,6 +41,7 @@ Proposed by - Vigynesh Bhatt
 [Gantt Chart](https://docs.google.com/spreadsheets/d/13IOJKO2tUqtbH20_CMbUdp7MkXsmt-lTwD5vIJ_7gA0/edit?usp=sharing)
 
 [Pert Chart](https://drive.google.com/file/d/1SOiKNZONYAA7we3HD9bBaXMxbwc0vDXy/view?usp=sharing)
+![](https://drive.google.com/file/d/1SOiKNZONYAA7we3HD9bBaXMxbwc0vDXy/view?usp=sharing)
 
 ## Git Repository
 https://github.com/JstnMcBrd/CS-428-Second-Hand-Marketplace
