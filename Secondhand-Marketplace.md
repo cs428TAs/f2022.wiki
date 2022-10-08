@@ -39,6 +39,7 @@ Proposed by - Vigynesh Bhatt
 * [Status Report: Oct 8 2022](https://docs.google.com/spreadsheets/d/1yVe1b8bWoSCjmKsN3a47uCWU_Nkzk4TK/edit?usp=sharing&ouid=106035129036443190484&rtpof=true&sd=true)
 ## Gantt Chart & Pert Chart
 [Gantt Chart](https://docs.google.com/spreadsheets/d/13IOJKO2tUqtbH20_CMbUdp7MkXsmt-lTwD5vIJ_7gA0/edit?usp=sharing)
+
 [Pert Chart](https://drive.google.com/file/d/1SOiKNZONYAA7we3HD9bBaXMxbwc0vDXy/view?usp=sharing)
 
 ## Git Repository
