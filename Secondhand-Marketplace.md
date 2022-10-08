@@ -37,5 +37,9 @@ Proposed by - Vigynesh Bhatt
 * [Status Report: Sept 24 2022](https://docs.google.com/spreadsheets/d/16wlR5vKU6MXfd5a0-rTbqA3uZ_SSsDhC/edit?usp=sharing&ouid=106035129036443190484&rtpof=true&sd=true)
 * [Status Report: Oct 1 2022](https://docs.google.com/spreadsheets/d/1gP4Uk-chflKAJBAHfpxl6ITNEIDbu3Xh/edit?usp=sharing&ouid=106035129036443190484&rtpof=true&sd=true)
 
+## Gantt Chart & Pert Chart
+[Gantt Chart](https://docs.google.com/spreadsheets/d/13IOJKO2tUqtbH20_CMbUdp7MkXsmt-lTwD5vIJ_7gA0/edit?usp=sharing)
+
+
 ## Git Repository
 https://github.com/JstnMcBrd/CS-428-Second-Hand-Marketplace
