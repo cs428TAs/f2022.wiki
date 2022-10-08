@@ -39,7 +39,7 @@ Blake Jensen, Britton Player, Corban Anderson, Ignacio R. de Almeida, Josh Belot
 
 [Roles and Responsibilities.pdf](https://github.com/cs428TAs/f2022/files/9699702/Roles.and.Responsibilities.pdf)
 
-##PERT and GANTT charts
+## PERT and GANTT charts
 
 [GANTT Chart - Sheet1.pdf](https://github.com/cs428TAs/f2022/files/9739902/GANTT.Chart.-.Sheet1.pdf)
 [PERT Chart.pdf](https://github.com/cs428TAs/f2022/files/9739904/PERT.Chart.pdf)
