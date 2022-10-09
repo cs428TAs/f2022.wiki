@@ -44,6 +44,7 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 - [Status Report 03 (10/08)](https://docs.google.com/spreadsheets/d/1_rwJC07KBwWD6m24_z4TbkDWrfkKeYlhrejDod9IFGo/edit#gid=0)
 
 ## PERT and Gantt Chart
+- [PERT/Gantt charts](https://docs.google.com/document/d/1gFvLQrmvYn9j8nscmMzDOV8peqDiDFjP5uxi64CQr_I/edit?usp=sharing)
 
 ## Design Document
 
