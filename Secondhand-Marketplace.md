@@ -43,5 +43,9 @@ Proposed by - Vigynesh Bhatt
 [Pert Chart](https://drive.google.com/file/d/1SOiKNZONYAA7we3HD9bBaXMxbwc0vDXy/view?usp=sharing)
 ![](https://drive.google.com/file/d/1SOiKNZONYAA7we3HD9bBaXMxbwc0vDXy/view?usp=sharing)
 
+## Architecture & Design
+
+[Architecture Diagram](https://drive.google.com/file/d/1a_zqD9RvKVFiwvSR5Ho2LC42Bwfhn5ts/view?usp=sharing)
+
 ## Git Repository
 https://github.com/JstnMcBrd/CS-428-Second-Hand-Marketplace
