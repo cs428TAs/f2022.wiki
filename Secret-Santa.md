@@ -62,6 +62,8 @@ Full Stack Developer
 ## Architecture and Design Doc
 [Architecture of Secret Santa.pdf](https://github.com/cs428TAs/f2022/files/9792643/Architecture.of.Secret.Santa.pdf)
 
+[Architecture of Secret Santa](https://drive.google.com/file/d/1W9_FUxW4bDJMQGyGcBmJ9cT8YHwVUpH1/view?usp=sharing)
+
 ### See Also
 - [Repository](https://github.com/nolanbarry/secret-santa)
 
