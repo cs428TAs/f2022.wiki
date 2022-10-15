@@ -47,5 +47,5 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 - [PERT/Gantt Charts](https://docs.google.com/document/d/1gFvLQrmvYn9j8nscmMzDOV8peqDiDFjP5uxi64CQr_I/edit?usp=sharing)
 
 ## Design Document
-
+- [Arch/Design Document](https://docs.google.com/document/d/1k1JemswqeHPM9OudyZ8RF2RbHjSbFHwh/edit?usp=sharing&ouid=103876650228743697420&rtpof=true&sd=true)
 ## Test Plan
