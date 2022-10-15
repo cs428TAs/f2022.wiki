@@ -53,6 +53,8 @@ Technical Writer (Sejeong Jeon):
 
 [10/8](https://docs.google.com/spreadsheets/d/1jq3c-R7U6SENb6xLGhQXFLDtlPTy9m6ZD1gK7jdIhKA/edit?usp=sharing)
 
+[10/15](https://docs.google.com/spreadsheets/d/1Q4K5yMEw0AkBFXl6kiO0_9lFjw_Xj8HJIHK56vEDVs8/edit?usp=sharing)
+
 ## Requirements
 [requirements](https://docs.google.com/document/d/17Lqyi5NgzllEPlZ4yHXGYqYvQjbJtNsVVJcOLYIJBwA/edit?usp=sharing)
 
@@ -61,3 +63,6 @@ Technical Writer (Sejeong Jeon):
 
 ## PERT Chart
 ![image](https://user-images.githubusercontent.com/59632133/194738753-459634dc-bd87-4f80-88dd-eb412f5e8c2f.png)
+
+## Architecture and Designs
+[Architectures and designs](https://docs.google.com/document/d/1fwdelFxMsGhl6y8Y-DpCdjWDgXswgkP8VlmXtes8XN0/edit?usp=sharing)
