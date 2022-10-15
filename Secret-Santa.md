@@ -59,6 +59,9 @@ Full Stack Developer
 
 [Gantt Chart - Google Sheets](https://docs.google.com/spreadsheets/d/1iwN2SX5XTA0WmcvSyGOwpdXTOeEC3bJS6iDWhHOnM24/edit?usp=sharing)
 
+## Architecture and Design Doc
+[Architecture of Secret Santa.pdf](https://github.com/cs428TAs/f2022/files/9792643/Architecture.of.Secret.Santa.pdf)
+
 ### See Also
 - [Repository](https://github.com/nolanbarry/secret-santa)
 
