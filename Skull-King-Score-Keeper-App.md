@@ -47,6 +47,13 @@ Blake Jensen, Britton Player, Corban Anderson, Ignacio R. de Almeida, Josh Belot
 ## Status Report 3:
 [CS428-weekly-status-report week 102-108.xlsx - Status Report.pdf](https://github.com/cs428TAs/f2022/files/9739905/CS428-weekly-status-report.week.102-108.xlsx.-.Status.Report.pdf)
 
+## Architecture and Design Document
+[Skull King Architecture and Design.pdf](https://github.com/cs428TAs/f2022/files/9793527/Skull.King.Architecture.and.Design.pdf)
+
+## Status Report 4:
+[CS428-weekly-status-report week 109-1015.xlsx - Status Report.pdf](https://github.com/cs428TAs/f2022/files/9793528/CS428-weekly-status-report.week.109-1015.xlsx.-.Status.Report.pdf)
+
+
 
 
 
