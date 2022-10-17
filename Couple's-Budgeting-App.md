@@ -33,7 +33,7 @@ The overall design would be very simple and easy to navigate allowing couples a 
 
 [GANTT Chart](https://docs.google.com/spreadsheets/d/1T0MT4nayrH6LjiCJbDJmlO9rDRntEJnLHv0feH2BmFE/edit?usp=sharing)
 
-[Architecture](https://drive.google.com/file/d/1FlNObDGNz7-0vvELxcDjVv1nmxfNN7Qt/view?usp=sharing)
+[Architecture](https://docs.google.com/document/d/187azRngSQ5ieHU65925LvxOlieLui1A4R8JNCtstuJQ/edit?usp=sharing)
 
 ## Organization Chart
 <img src=https://user-images.githubusercontent.com/63213570/192112670-56022ba0-076e-4f83-87a4-42326261a156.png width="500">
