@@ -62,6 +62,9 @@ Full Stack Developer
 ## Architecture and Design Doc
 [Architecture of Secret Santa](https://drive.google.com/file/d/1W9_FUxW4bDJMQGyGcBmJ9cT8YHwVUpH1/view?usp=sharing)
 
+## Testing Plan
+[Testing Plan](https://docs.google.com/document/d/1bUM9nhONRecKWjofpY7EWotP2RGGYPqNNCOQ3F6qVhQ/edit?usp=sharing)
+
 ### See Also
 - [Repository](https://github.com/nolanbarry/secret-santa)
 
