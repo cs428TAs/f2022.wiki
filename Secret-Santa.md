@@ -28,6 +28,8 @@ Project Manager: Alexis Alvarez
 
 [October 15 Report](https://docs.google.com/spreadsheets/d/1TMMVtEp5aXgj54YHftTysfBQS-jH5zzz/edit?usp=sharing&ouid=117187401788081882486&rtpof=true&sd=true)
 
+[October 22 Report](https://docs.google.com/spreadsheets/d/1L82I0oEVegeSr35fX2wNZw1aViYvlU0E/edit?usp=sharing&ouid=117187401788081882486&rtpof=true&sd=true)
+
 ## Roles and Responsibilities
 Chief Architect
 * Design front and back end communication
