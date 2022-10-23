@@ -53,6 +53,11 @@ Blake Jensen, Britton Player, Corban Anderson, Ignacio R. de Almeida, Josh Belot
 ## Status Report 4:
 [CS428-weekly-status-report week 109-1015.xlsx - Status Report.pdf](https://github.com/cs428TAs/f2022/files/9793528/CS428-weekly-status-report.week.109-1015.xlsx.-.Status.Report.pdf)
 
+## Test Plan
+[Test Plan.pdf](https://github.com/cs428TAs/f2022/files/9845742/Test.Plan.pdf)
+
+## Status Report 5:
+[CS428-weekly-status-report week 1017-1022.xlsx - Status Report.pdf](https://github.com/cs428TAs/f2022/files/9845743/CS428-weekly-status-report.week.1017-1022.xlsx.-.Status.Report.pdf)
 
 
 
