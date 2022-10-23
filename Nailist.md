@@ -55,6 +55,8 @@ Technical Writer (Sejeong Jeon):
 
 [10/15](https://docs.google.com/spreadsheets/d/1Q4K5yMEw0AkBFXl6kiO0_9lFjw_Xj8HJIHK56vEDVs8/edit?usp=sharing)
 
+[10/22](https://docs.google.com/spreadsheets/d/1_2kFK63MDJM3NVAtAxvyYvi8cNqUCnZycvKrPZr4iQg/edit?usp=sharing)
+
 ## Requirements
 [requirements](https://docs.google.com/document/d/17Lqyi5NgzllEPlZ4yHXGYqYvQjbJtNsVVJcOLYIJBwA/edit?usp=sharing)
 
