@@ -36,6 +36,8 @@ The overall design would be very simple and easy to navigate allowing couples a 
 
 [Architecture and Design](https://docs.google.com/document/d/187azRngSQ5ieHU65925LvxOlieLui1A4R8JNCtstuJQ/edit?usp=sharing)
 
+[Test Plan](https://docs.google.com/document/d/14Z7SHVaHcJ6D58gJPM4ft94tPVNiS-sE-I4HPJ0u94U/edit?usp=sharing)
+
 ## Organization Chart
 <img src=https://user-images.githubusercontent.com/63213570/192112670-56022ba0-076e-4f83-87a4-42326261a156.png width="500">
 
