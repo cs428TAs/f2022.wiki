@@ -44,6 +44,7 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 - [Status Report 03 (10/08)](https://docs.google.com/spreadsheets/d/1_rwJC07KBwWD6m24_z4TbkDWrfkKeYlhrejDod9IFGo/edit#gid=0)
 - [Status Report 04 (10/15)](https://docs.google.com/spreadsheets/d/1btWokIcQ47Bt3lR4V9pP6ysFNUVqVtbRJFWElbPolLw/edit?usp=sharing)
 - [Status Report 05 (10/22)](https://docs.google.com/spreadsheets/d/12iWYSAuEjDlnAt4yTohgajh4CB7A5BBSU_-gKncJZjA/edit?usp=sharing)
+- [Status Report 06 (10/29)](https://docs.google.com/spreadsheets/d/1yhcELiZm4j30W1EXIZvDdVsqqjK3Bugz7D-bopBhR1o/edit?usp=sharing)
 
 ## PERT and Gantt Chart
 - [PERT/Gantt Charts](https://docs.google.com/document/d/1gFvLQrmvYn9j8nscmMzDOV8peqDiDFjP5uxi64CQr_I/edit?usp=sharing)
