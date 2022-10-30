@@ -50,7 +50,7 @@ Proposed by - Vigynesh Bhatt
 
 [Architecture Diagram](https://drive.google.com/file/d/1a_zqD9RvKVFiwvSR5Ho2LC42Bwfhn5ts/view?usp=sharing)
 
-## Test Plan
+## Deliverable 6 (Test/SQA)
 
 [Test Plan](https://docs.google.com/document/d/12IKb6GDgxK0GB_YsKTIzhxRzuTm2g3f3rcW67kD4DE0/edit?usp=sharing)
 
