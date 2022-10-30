@@ -70,3 +70,4 @@ Technical Writer (Sejeong Jeon):
 [Architectures and designs](https://docs.google.com/document/d/1fwdelFxMsGhl6y8Y-DpCdjWDgXswgkP8VlmXtes8XN0/edit?usp=sharing)
 
 ## Test Plan
+[Test Plan](https://docs.google.com/document/d/1ZRMTTBgEkrsTCrL0QM4j26xj1HF0z7_AL67RKB3DN24/edit?usp=sharing)
