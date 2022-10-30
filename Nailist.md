@@ -68,3 +68,5 @@ Technical Writer (Sejeong Jeon):
 
 ## Architecture and Designs
 [Architectures and designs](https://docs.google.com/document/d/1fwdelFxMsGhl6y8Y-DpCdjWDgXswgkP8VlmXtes8XN0/edit?usp=sharing)
+
+## Test Plan
