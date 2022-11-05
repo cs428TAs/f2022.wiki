@@ -29,6 +29,8 @@ The overall design would be very simple and easy to navigate allowing couples a 
 
 [Status Report #6 (October 29)](https://docs.google.com/spreadsheets/d/1C69pu10-6g46jMEFb18sJ6PXmW140f-d/edit?usp=sharing&ouid=107250717308352717984&rtpof=true&sd=true)
 
+[Status Report #7 (November 5)](https://docs.google.com/spreadsheets/d/1l16hEUT4Y1rAOmp3sEF4CbjlaQo4voOD/edit?usp=sharing&ouid=107250717308352717984&rtpof=true&sd=true)
+
 ## Deliverables :paperclip:
 [Project Requirements](https://docs.google.com/document/d/1x3ESrO6RYVP_Lr6niphhsli6-6xOOloy-MQBWEDgKsY/edit?usp=sharing)
 
