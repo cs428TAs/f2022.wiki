@@ -39,7 +39,7 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 
 ## Status Reports
 
-- [Status Report 01 (9/24)](https://docs.google.com/spreadsheets/d/1eblHrxumXEHMwFehZtdGlZqEujpCLJ4OZoF3uF4PowE/edit#gid=0)
+- [Status Report 01 (09/24)](https://docs.google.com/spreadsheets/d/1eblHrxumXEHMwFehZtdGlZqEujpCLJ4OZoF3uF4PowE/edit#gid=0)
 - [Status Report 02 (10/01)](https://docs.google.com/spreadsheets/d/1ZzDsm-cLT7HEk5sw6ZQmW-2Udfg1SMZxAbOGMvtusHU/edit#gid=0)
 - [Status Report 03 (10/08)](https://docs.google.com/spreadsheets/d/1_rwJC07KBwWD6m24_z4TbkDWrfkKeYlhrejDod9IFGo/edit#gid=0)
 - [Status Report 04 (10/15)](https://docs.google.com/spreadsheets/d/1btWokIcQ47Bt3lR4V9pP6ysFNUVqVtbRJFWElbPolLw/edit?usp=sharing)
