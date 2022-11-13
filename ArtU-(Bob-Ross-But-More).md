@@ -55,4 +55,4 @@ _PROPOSED BY: Eliza Hales and Art BFA Major Emma Bennion_
 - [Arch/Design Document](https://docs.google.com/document/d/1k1JemswqeHPM9OudyZ8RF2RbHjSbFHwh/edit?usp=sharing&ouid=103876650228743697420&rtpof=true&sd=true)
 
 ## Test Plan
-- [Test/SQA Document Plan](https://docs.google.com/document/d/1struVVwedTvFkNJtJfrS9ybTHW2kK178QJ46EmzAswI/edit?usp=sharing)
+- [Test/SQA Document](https://docs.google.com/document/d/1struVVwedTvFkNJtJfrS9ybTHW2kK178QJ46EmzAswI/edit?usp=sharing)
