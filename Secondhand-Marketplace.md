@@ -42,6 +42,8 @@ Proposed by - Vigynesh Bhatt
 * [Status Report: Oct 29 2022](https://docs.google.com/spreadsheets/d/1OuRSDotBxdAZNDEvqSC7ogDoQZDQ-KwQ/edit?usp=sharing&ouid=106035129036443190484&rtpof=true&sd=true)
 * [Status Report: Nov 5 2022](https://docs.google.com/spreadsheets/d/1P9MSZz57kQjwh_DilSzSEK7O1-tijTfh/edit?usp=sharing&ouid=106035129036443190484&rtpof=true&sd=true)
 * [Status Report: Nov 12 2022](https://docs.google.com/spreadsheets/d/1k5Mjq-ls7IaATnbCcg0PuFB3eYVdhCld/edit?usp=sharing&ouid=106035129036443190484&rtpof=true&sd=true)
+* [Status Report: Nov 26 2022](https://docs.google.com/spreadsheets/d/1vPnc4EXZJkOOW1jnHX_kSLfFoIQlnaS_/edit?usp=sharing&ouid=113601682743136313467&rtpof=true&sd=true)
+
 ## Gantt Chart & Pert Chart
 [Gantt Chart](https://docs.google.com/spreadsheets/d/13IOJKO2tUqtbH20_CMbUdp7MkXsmt-lTwD5vIJ_7gA0/edit?usp=sharing)
 
