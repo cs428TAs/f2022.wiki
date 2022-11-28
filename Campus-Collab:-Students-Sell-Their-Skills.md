@@ -26,6 +26,7 @@ Plenty of university students studying computer science struggle to find ways to
      <li> <a href="https://docs.google.com/spreadsheets/d/1rf48uNL5Vs465Rd-y7_K-Z6Q0FLsPFlJ2GzpS2wQMbo/edit#gid=0"> Oct. 31 - Nov. 5 </a> </li>
      <li> <a href="https://docs.google.com/spreadsheets/d/1FlS0f-LDnlJRS-2htAXADNNmpQ960BobdbWiC1DjzsQ/edit#gid=0"> Nov. 7 - Nov. 12 </a> </li>
      <li> <a href="https://docs.google.com/spreadsheets/d/1aSjgo-uIcSOhbtVM9bCunL28QPPWSKFHhdDpNCbT36o/edit#gid=0"> Nov. 14 - Nov. 26 </a> </li>
+     <li> <a href="https://docs.google.com/spreadsheets/d/1sLJacS2bH3PObuDZd32CEfU-7pSsbrtUdvKTldzoi7U/edit#gid=0"> Nov. 28 - Dec. 7 </a> </li>
 </ol>
 
 ### Deliverables
